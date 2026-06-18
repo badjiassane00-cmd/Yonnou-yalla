@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Async Exemple</title>
+</head>
+
+<body>
+    <div id="carre" style="width:50px; height:50px; background:red;"></div>
+
+    <script>
+
+        carre = document.getElementById("carre");
+
+        async function changerCouleur() {
+
+
+            await new Promise(a => setTimeout(a, 5000));
+            carre.style.background = "yellow";
+
+
+            await new Promise(r => setTimeout(r, 3000));
+            carre.style.background = "green";
+
+            setTimeout(() => {
+                carre.style.background = "orange";
+            }, 2000)
+
+        }
+
+        changerCouleur();
+
+
+    </script>
+</body>
+
+</html>
