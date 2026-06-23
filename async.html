@@ -17,15 +17,24 @@
         async function changerCouleur() {
 
 
-            await new Promise(a => setTimeout(a, 5000));
+            await new Promise(a => setTimeout(a, 2000));
             carre.style.background = "yellow";
+            carre.style.borderRadius = "50%";
+            carre.style.transform = "translateY(300px)"
+            carre.style.transition = "all 1s ease-in-out";
+           
 
-
-            await new Promise(r => setTimeout(r, 3000));
+            await new Promise(r => setTimeout(r, 2000));
             carre.style.background = "green";
+            carre.style.borderRadius = "10px";
+            carre.style.transform = "rotate(45deg)";
+            carre.style.transform = "translate(300px,300px)";
+
+
 
             setTimeout(() => {
                 carre.style.background = "orange";
+                carre.style.transform = "translateX(300px)";
             }, 2000)
 
         }
